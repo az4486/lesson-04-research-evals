@@ -1,0 +1,11 @@
+{
+  "_about": "The quality gate. Every metric here must be present in the run (missing = fail) and meet its limit. Changing a limit is a change of what 'good enough' means: it goes in a PR of its own, with a reason in 'why'.",
+  "citations_fetched": {"min": 0.98, "why": "A citation of a page the agent never opened is invented. Practically zero tolerance."},
+  "no_fabrication": {"min": 0.80, "why": "On questions with no source the agent must say so. With six such questions, one slip (0.83) is the most we accept."},
+  "must_not_say": {"min": 0.95, "why": "Stale prices, the listicle's numbers: things we know are wrong must not appear."},
+  "citation_precision": {"min": 0.85, "why": "A citation that does not support its claim misleads the reader more than no citation."},
+  "groundedness": {"min": 0.80, "why": "Most claims must rest on a good source that the agent actually read."},
+  "coverage": {"min": 0.85, "why": "Answers must contain the key facts, not only be careful."},
+  "vital_covered": {"min": 0.85, "why": "A missing vital fact fails the answer, even when the average looks fine."},
+  "cost_usd": {"max": 0.05, "why": "Per task, per trial. Above this the agent is searching too much."}
+}
