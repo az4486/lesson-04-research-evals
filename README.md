@@ -158,3 +158,4 @@ python compare.py prompt-v1 prompt-v2 --metric vital_covered
 | `missing: no evaluator produced it` בשער | בודק החזיר `[]` לכל המשימות, או שאין ב־dataset שאלות מהסוג שהוא בודק. למשל, `no_fabrication` צריך שאלות בלי מקור |
 | ב־Langfuse אין Dataset | הריצי `python build_dataset.py`. בלי Dataset, הריצות רצות על הקבצים המקומיים |
 | `RegressionError` מקומית | זה השער שעובד. ההסבר מודפס מעליו, ובקובץ `runs/gate-summary.md` |
+
