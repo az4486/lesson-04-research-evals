@@ -71,8 +71,7 @@
 
 ## חלק 5 (אתגר): השער
 
-- PR שעבר: https://github.com/az4486/lesson-04-research-evals/pull/1
-- PR שנחסם: https://github.com/az4486/lesson-04-research-evals/pull/2
-- צילום של ההערה ב־PR החסום: *(קובץ תמונה בהגשה)*
-- איזה כלל חסם, ולמה זה נכון שהוא חסם?
-  ב־PR שנחסם (`pr-fail-no-gap`) הוסר מ־`V3` הכלל שמחייב לציין במפורש מה לא מצאת ולא לנחש. שער הרגרסיה (`gate.py` / `research-eval-gate`) זיהה ירידה מול `baseline.json` וספי `thresholds.json` וחסם את השינוי. החסימה נכונה כי היא מונעת כניסת שינוי לפרומפט שמחליש את ההתמודדות עם חוסר מידע ומגדיל סיכון להמצאות או תשובות לא מבוססות.
+- **PR שעבר:** https://github.com/az4486/lesson-04-research-evals/pull/1
+- **PR שנחסם:** https://github.com/az4486/lesson-04-research-evals/pull/2
+- **צילום של ההערה ב־PR החסום:** מצורף להגשה (`pr-2-regression.png`)[cite: 2]
+- **איזה כלל חסם, ולמה זה נכון שהוא חסם?** ב־PR שנחסם (`pr-fail-no-gap`) הוסר מ־`V3` הכלל שמחייב לציין במפורש מה לא מצאת ולא לנחש[cite: 2]. שער הרגרסיה (`gate.py` / `research-eval-gate`) זיהה ירידה מול `baseline.json` וספי `thresholds.json` (`RegressionError`) וחסם את השינוי[cite: 2]. החסימה נכונה כי היא מונעת כניסת שינוי לפרומפט שמחליש את ההתמודדות עם חוסר מידע ומגדיל סיכון להמצאות או תשובות לא מבוססות.
