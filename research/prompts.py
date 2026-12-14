@@ -43,3 +43,4 @@ def system_prompt(version: str) -> str:
     if version not in PROMPTS:
         raise KeyError(f"no prompt version {version!r}. Known: {', '.join(PROMPTS)}")
     return PROMPTS[version] + FORMAT
+
